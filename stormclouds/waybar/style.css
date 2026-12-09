@@ -1,0 +1,73 @@
+/* Storm Clouds palette, same as foot, vindle and aizer:
+   #3A4E5E #475968 #5A6B77 #818D91 #A7B0AE #E3E2D8 */
+* {
+  font-family: "JetBrainsMono Nerd Font Mono", monospace;
+  font-size: 11.2pt;
+  font-weight: 500;
+  min-height: 0;
+  border: none;
+  border-radius: 0;
+  transition: none;
+}
+
+window#waybar {
+  background: #3A4E5E;
+  color: #A7B0AE;
+  border: 1px solid #3A4E5E;
+  box-shadow: inset 0 0 0 1px #818D91;
+}
+
+#workspaces {
+  margin-left: 4px;
+}
+
+#workspaces button {
+  min-width: 22px;
+  min-height: 0;
+  padding: 0 2px;
+  margin: 4px 1px;
+  color: #818D91;
+  background: transparent;
+}
+
+#workspaces button.active {
+  color: #3A4E5E;
+  background: #E3E2D8;
+  font-weight: 700;
+}
+
+#workspaces button.urgent {
+  color: #3A4E5E;
+  background: #818D91;
+  font-weight: 700;
+}
+
+#workspaces button:hover {
+  background: #475968;
+  color: #E3E2D8;
+  min-height: 28px;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+#cpu,
+#memory,
+#clock {
+  padding: 0 6px;
+}
+
+#cpu {
+  color: #818D91;
+  margin-right: 2px;
+}
+
+#memory {
+  color: #A7B0AE;
+  margin-right: 12px;
+}
+
+#clock {
+  color: #E3E2D8;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
