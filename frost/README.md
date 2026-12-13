@@ -1,6 +1,6 @@
 # nwm + st dotfiles
 
-Personal config for tinyopsec/nwm and tinyopsec/st-patched.
+Personal config for [tinyopsec/nwm](https://github.com/tinyopsec/nwm) and [tinyopsec/st-patched](https://github.com/tinyopsec/st-patched).
 
 ## Compatibility
 

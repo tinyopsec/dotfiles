@@ -1,10 +1,10 @@
 # vindle + foot + waybar dotfiles
 
-Personal config for tinyopsec/vindle on FreeBSD, with foot and waybar outside the compositor. One palette is shared by all three.
+Personal config for [tinyopsec/vindle](https://github.com/tinyopsec/vindle) on FreeBSD, with [foot](https://codeberg.org/dnkl/foot) and [waybar](https://github.com/Alexays/Waybar) outside the compositor. One palette is shared by all three.
 
 ## Files
 
-- `vindle/config.lua` - vindle config, borders, keybinds, autostart with swaybg and waybar
+- `vindle/config.lua` - vindle config, borders, keybinds, autostart with [swaybg](https://github.com/swaywm/swaybg) and waybar
 - `foot/foot.ini` - foot terminal config
 - `waybar/config.jsonc` - waybar layout and modules
 - `waybar/style.css` - waybar colors and workspace buttons
@@ -40,4 +40,4 @@ cp wallpaper.png ~/.local/share/backgrounds/"Dramatic Storm Clouds Above a Glowi
 - Compositor: vindle (Wayland, wlroots).
 - Terminal: foot, JetBrainsMono Nerd Font Mono 11.2.
 - Bar: waybar with ext/workspaces showing tag numbers 1 to 9, two borders matching the vindle border pair.
-- Launcher: aizer on Super+d, same palette.
+- Launcher: [aizer](https://github.com/tinyopsec/aizer) on Super+d, same palette.
